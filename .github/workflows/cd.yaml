@@ -70,7 +70,7 @@ jobs:
           NAMESPACE="toolbox"
 
           # Create namespace
-          kubectl create namespace $NAMESPACE --dry-run=client -o yaml | kubectl apply -f -
+          kubectl apply -f deployment/base/namespace.yaml
 
           # Copy Redis secret from redis namespace to toolbox namespace
           kubectl get secret redis-secret --namespace=redis -o json \
