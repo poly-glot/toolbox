@@ -19,4 +19,4 @@ configMapGenerator:
 images:
 - name: app:latest
   newName: lhr.ocir.io/lrhvckxzwf3l/toolbox
-  newTag: a809f2379daac9aaeaa5aa3c70c36905762cfcf3
+  newTag: 222fcdcb1adebf90888badbe16d4ca7b6722a2f5
